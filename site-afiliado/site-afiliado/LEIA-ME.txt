@@ -1,0 +1,31 @@
+SITE DE AFILIADOS - GUIA RAPIDO
+
+A) VER O SITE NO COMPUTADOR
+   Descompacte a pasta INTEIRA e abra index.html no Chrome (nao abra por previa de WhatsApp).
+
+B) ANTES DE COLOCAR NO AR (5 minutos)
+   1. ajustes.json: preencha "nome", "email" (obrigatorio: aparece em Contato e Privacidade),
+      "responsavel" (seu nome ou apelido), "whatsapp" e "instagram" (links comecando com https://).
+      Quando for aprovado na Amazon, troque "amazonAssociado" para true.
+   2. monitorados.json: apague os 8 exemplos e coloque os seus produtos:
+        {"link":"SEU-LINK-DE-AFILIADO","preco":299.90}
+      Opcionais: "nome", "categoria", "imagem", "parcelas", "precoDe", "analise", "pros", "contras", "nota".
+   3. Instale o Node.js (nodejs.org, versao LTS), abra o terminal na pasta e rode:
+        node atualizar.mjs          (gera index.html, p/, paginas legais)
+        node teste-seguranca.mjs    (simula ataques; deve terminar com TODOS OS TESTES PASSARAM)
+
+C) COLOCAR NO AR
+   Rapido: app.netlify.com/drop -> arraste a pasta. (Netlify aplica o arquivo _headers de seguranca.)
+   Automatico: GitHub -> suba a pasta inteira (inclusive .github) -> Settings > Pages > Deploy from a branch > main.
+   Precos atualizando sozinhos a cada 6h: o robo em .github/workflows. Mercado Livre: Settings > Secrets > Actions
+   com ML_CLIENT_ID e ML_CLIENT_SECRET.
+
+D) SEGURANCA (faca antes de publicar)
+   - Ative verificacao em duas etapas (2FA) na sua conta do GitHub/Netlify: e o maior risco real do site.
+   - Nunca coloque senhas ou chaves em arquivos: use somente os Secrets do GitHub.
+   - Nao edite index.html nem p/ na mao (o robo sobrescreve). Visual: estilo.css e modelo-index.html.
+   - Revise as paginas Privacidade e Termos (sao modelos) e, se puder, consulte um advogado.
+
+E) PARA APROVACAO NOS PROGRAMAS DE AFILIADOS
+   Site no ar com link publico, paginas Sobre, Contato, Privacidade e Termos (ja geradas), aviso de afiliado no rodape
+   e conteudo proprio (use "analise", "pros" e "contras" nos produtos).

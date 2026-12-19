@@ -1,0 +1,89 @@
+[
+ {
+  "id": "ex-fone",
+  "nome": "Fone Bluetooth com cancelamento de ruído (EXEMPLO)",
+  "loja": "Amazon",
+  "categoria": "Áudio",
+  "link": "#seu-link-afiliado",
+  "preco": 299.9,
+  "precoDe": 449.9,
+  "parcelas": "10x de R$ 29,99",
+  "maisVendido": true,
+  "destaque": true,
+  "destaques": [
+   "Texto de exemplo: escreva aqui, com as suas palavras, por que você indica este produto."
+  ],
+  "nota": 8.5,
+  "analise": "(TEXTO DE EXEMPLO) Escreva aqui a sua opinião sobre o produto, com as suas palavras: para quem ele serve e se vale o preço.",
+  "pros": [
+   "(exemplo) Ponto positivo 1",
+   "(exemplo) Ponto positivo 2"
+  ],
+  "contras": [
+   "(exemplo) Ponto de atenção 1"
+  ]
+ },
+ {
+  "id": "ex-teclado",
+  "nome": "Teclado mecânico sem fio (EXEMPLO)",
+  "loja": "KaBuM!",
+  "categoria": "Periféricos",
+  "link": "#seu-link-afiliado",
+  "preco": 239.9,
+  "precoDe": 329.9
+ },
+ {
+  "id": "ex-mouse",
+  "nome": "Mouse gamer 8000 DPI (EXEMPLO)",
+  "loja": "Mercado Livre",
+  "categoria": "Periféricos",
+  "link": "#seu-link-afiliado",
+  "preco": 99.9,
+  "precoDe": 139.9,
+  "maisVendido": true
+ },
+ {
+  "id": "ex-watch",
+  "nome": "Smartwatch com GPS (EXEMPLO)",
+  "loja": "Magalu",
+  "categoria": "Wearables",
+  "link": "#seu-link-afiliado",
+  "preco": 389
+ },
+ {
+  "id": "ex-carregador",
+  "nome": "Carregador turbo 65W GaN (EXEMPLO)",
+  "loja": "Amazon",
+  "categoria": "Acessórios",
+  "link": "#seu-link-afiliado",
+  "preco": 119.9,
+  "precoDe": 169.9
+ },
+ {
+  "id": "ex-caixa",
+  "nome": "Caixa de som portátil à prova d’água (EXEMPLO)",
+  "loja": "Shopee",
+  "categoria": "Áudio",
+  "link": "#seu-link-afiliado",
+  "preco": 149.9,
+  "precoDe": 219.9
+ },
+ {
+  "id": "ex-ssd",
+  "nome": "SSD NVMe 1 TB (EXEMPLO)",
+  "loja": "KaBuM!",
+  "categoria": "Computador",
+  "link": "#seu-link-afiliado",
+  "preco": 379.9,
+  "precoDe": 499.9,
+  "parcelas": "12x de R$ 31,66"
+ },
+ {
+  "id": "ex-webcam",
+  "nome": "Webcam Full HD com microfone (EXEMPLO)",
+  "loja": "Mercado Livre",
+  "categoria": "Computador",
+  "link": "#seu-link-afiliado",
+  "preco": 159.9
+ }
+]

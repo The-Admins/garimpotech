@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>{{NOME}} — ofertas de tecnologia conferidas todo dia</title>
+<meta name="description" content="Fones, celulares, periféricos e gadgets com o melhor preço das maiores lojas do Brasil. Veja avaliações e histórico de preço antes de comprar.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{CSP}}{{FAV}}
+<script>document.documentElement.className="js"</script>
+<meta property="og:title" content="{{NOME}} — ofertas de tecnologia"><meta property="og:description" content="Preços conferidos, histórico de preço e avaliações antes de comprar."><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+{{CSS}}
+</head>
+<body>
+<a class="skip" href="#ofertas">Pular para as ofertas</a>
+<div class="bar">{{FAIXA}}</div>
+<div class="demo" {{DEMOH}}>Modo exemplo: troque os produtos e os links no arquivo monitorados.json. Este aviso some sozinho quando todos os links forem reais.</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">{{NOME}}</a>
+  <div class="search"><label class="skip" for="q">Buscar produto</label><input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Buscar: fone, teclado, celular…"></div>
+  <a class="btn btn-p" href="{{ZAP}}" target="_blank" rel="noopener" {{ZAPH}}>Grupo de ofertas</a>
+</div></header>
+
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Tecnologia com preço bom, sem você caçar em dez lojas.</h1>
+    <p class="lead">Eu confiro os preços nas maiores lojas do Brasil, separo o que vale a pena e te mostro avaliações e histórico de preço antes de você ir para a loja oficial.</p>
+    <div class="cta-row">
+      <a class="btn btn-p" href="#ofertas">Ver as ofertas de hoje</a>
+      <a class="btn btn-o" href="{{ZAP}}" target="_blank" rel="noopener" {{ZAPH}}>Receber alertas no WhatsApp</a>
+    </div>
+    <small>Você paga o mesmo preço da loja. Posso ganhar uma comissão pela indicação.</small>
+  </div>
+  <aside class="feat" aria-label="Oferta em destaque">{{DESTAQUE}}</aside>
+</div></section>
+
+<section class="trust" aria-label="Por que comprar por aqui"><div class="wrap"><ul>
+  <li><strong>Compra na loja oficial</strong><span>Você finaliza o pedido no site da própria loja, com a garantia e o suporte dela.</span></li>
+  <li><strong>Data de cada preço</strong><span>Cada oferta mostra o dia em que o preço foi conferido. Ele pode mudar na loja.</span></li>
+  <li><strong>Sem custo extra</strong><span>O link de indicação não aumenta o valor que você paga.</span></li>
+</ul></div></section>
+
+<section class="shop" id="ofertas"><div class="wrap">
+  <h2>Ofertas de tecnologia</h2>
+  <div class="tools">
+    <div id="chips" class="chips" role="group" aria-label="Categorias"></div>
+    <label class="skip" for="sort">Ordenar</label>
+    <select id="sort"><option value="rel">Em destaque</option><option value="off">Maior desconto</option><option value="asc">Menor preço</option><option value="desc">Maior preço</option></select>
+  </div>
+  <p class="cont" id="cont" aria-live="polite" hidden></p>
+  <div class="grid" id="grid">
+{{GRADE}}
+  </div>
+  <p class="empty" id="vazio" hidden>Nenhum produto encontrado. Tente outra palavra ou categoria.</p>
+</div></section>
+
+<div class="wrap"><section class="zap" {{ZAPH}}><div class="wrap2">
+  <div><h2>Quando o preço cair, você fica sabendo primeiro.</h2><p>Entre no grupo do WhatsApp. Eu aviso só das ofertas que passam no meu filtro, sem spam.</p></div>
+  <a class="btn" href="{{ZAP}}" target="_blank" rel="noopener">Entrar no grupo grátis</a>
+</div></section></div>
+
+<div class="wrap"><section class="faq" aria-labelledby="fq">
+  <h2 id="fq">Dúvidas antes de comprar</h2>
+  <details><summary>Eu compro de vocês ou da loja?</summary><p>Da loja. Este site reúne ofertas e te leva ao anúncio oficial. O pagamento, a entrega e a garantia são da própria loja.</p></details>
+  <details><summary>O preço é o mesmo que eu veria direto na loja?</summary><p>Sim. O link só identifica que você veio daqui. Como as lojas mudam preços o tempo todo, confira o valor final na tela de compra.</p></details>
+  <details><summary>Como vocês ganham dinheiro?</summary><p>Sou afiliado: quando alguém compra pelo meu link, a loja me paga uma comissão. Isso não altera o seu preço e não muda quais produtos eu indico.</p></details>
+  <details><summary>A oferta acabou. E agora?</summary><p>Ofertas têm prazo e estoque definidos pela loja. Entre no grupo do WhatsApp para ser avisado quando o produto voltar a cair de preço.</p></details>
+</section></div>
+</main>
+
+<footer><div class="wrap">
+  <strong>{{NOME}}</strong>
+  <nav class="fnav" aria-label="Páginas do site">{{LINKS}}</nav>
+  <p><b>Aviso de afiliado:</b> este site contém links de afiliados. Se você comprar por eles, posso receber uma comissão, sem custo adicional para você. Preços, estoque e condições são definidos pelas lojas e podem mudar sem aviso. Marcas e logotipos pertencem aos seus donos.</p>
+  {{AMAZON}}
+</div></footer>
+
+<script>
+/* Melhoria opcional: filtros, busca e ordenação. A vitrine já funciona sem isto. */
+(function(){
+  var grid=document.getElementById("grid"), orig=[].slice.call(grid.children), cat="Todos", sort="rel", q="", rolou=false;
+  var chips=document.getElementById("chips"), cont=document.getElementById("cont"), campo=document.getElementById("q");
+  var norm=function(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")};
+  var cats=["Todos"]; if(orig.some(function(c){return c.dataset.baixou==="1"})) cats.push("Baixaram de preço");
+  orig.forEach(function(c){ if(cats.indexOf(c.dataset.cat)<0) cats.push(c.dataset.cat) });
+  function desenhaChips(){
+    chips.innerHTML=""; cats.forEach(function(c){
+      var b=document.createElement("button"); b.type="button"; b.className="chip"; b.textContent=c;
+      b.setAttribute("aria-pressed",c===cat); b.onclick=function(){cat=c;desenhaChips();render()}; chips.appendChild(b);
+    });
+  }
+  function render(){
+    var l=orig.filter(function(c){
+      var ok=cat==="Todos"||(cat==="Baixaram de preço"?c.dataset.baixou==="1":c.dataset.cat===cat);
+      return ok&&c.dataset.q.indexOf(q)>-1;
+    });
+    var n=function(c,k){return parseFloat(c.dataset[k])};
+    if(sort==="off") l.sort(function(a,b){return n(b,"off")-n(a,"off")});
+    if(sort==="asc") l.sort(function(a,b){return n(a,"preco")-n(b,"preco")});
+    if(sort==="desc") l.sort(function(a,b){return n(b,"preco")-n(a,"preco")});
+    orig.forEach(function(c){c.hidden=l.indexOf(c)<0});
+    l.forEach(function(c){grid.appendChild(c)});
+    document.getElementById("vazio").hidden=l.length>0;
+    cont.hidden=!(q!==""||cat!=="Todos");
+    cont.textContent=l.length+(l.length===1?" produto encontrado":" produtos encontrados");
+  }
+  function vaiParaOfertas(){document.getElementById("ofertas").scrollIntoView({behavior:"smooth"})}
+  document.getElementById("sort").onchange=function(e){sort=e.target.value;render()};
+  campo.oninput=function(e){q=norm(e.target.value.trim());render();if(q&&!rolou){rolou=true;vaiParaOfertas()}if(!q)rolou=false};
+  campo.onkeydown=function(e){if(e.key==="Enter"){e.preventDefault();campo.blur();vaiParaOfertas()}};
+  desenhaChips();
+})();
+</script>
+</body>
+</html>
